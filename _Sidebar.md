@@ -11,6 +11,7 @@
 - [API reference](API-Reference)
 - [Live interop](Live-Interop)
 - [State of the art](State-of-the-Art)
+- [Tools landscape](Tools-Landscape)
 - [Changelog](Changelog)
 - [Roadmap](Roadmap)
 
