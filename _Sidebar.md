@@ -7,6 +7,7 @@
 - [Input formats](Input-Formats)
 - [Statistics](Statistics)
 - [Network & estimators](Network-and-Estimators)
+- [Monitoring](Monitoring)
 - [Validation](Validation)
 - [API reference](API-Reference)
 - [Live interop](Live-Interop)
