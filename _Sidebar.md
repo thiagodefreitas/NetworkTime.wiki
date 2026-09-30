@@ -8,6 +8,7 @@
 - [Statistics](Statistics)
 - [Network & estimators](Network-and-Estimators)
 - [PTP & time error](PTP-and-Time-Error)
+- [Sources & bounds](Sources-Instruments-Bounds)
 - [Monitoring](Monitoring)
 - [Validation](Validation)
 - [API reference](API-Reference)
