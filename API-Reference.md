@@ -27,5 +27,6 @@ A [`TimeSeries`](https://thiagodefreitas.github.io/NetworkTime/api/series/) has 
 | [`ntpstats.estimators`](https://thiagodefreitas.github.io/NetworkTime/api/estimators/) | estimator API and reference algorithms |
 | [`ntpstats.simulate`](https://thiagodefreitas.github.io/NetworkTime/api/simulate/) | clocks, paths, scenarios with ground truth |
 | [`ntpstats.bench`](https://thiagodefreitas.github.io/NetworkTime/api/bench/) | benchmark runner |
-| [`ntpstats.sntp`](https://thiagodefreitas.github.io/NetworkTime/api/sntp/), [`ntpstats.nts`](https://thiagodefreitas.github.io/NetworkTime/api/nts/) | measurement clients |
+| [`ntpstats.sntp`](https://thiagodefreitas.github.io/NetworkTime/api/sntp/), [`ntpstats.nts`](https://thiagodefreitas.github.io/NetworkTime/api/nts/) | measurement clients (NTPv4, RFC 9769 interleaved, NTPv5, NTS, NTS pools) |
+| [`ntpstats.roughtime`](https://thiagodefreitas.github.io/NetworkTime/api/roughtime/) | Roughtime client, chained measurements, malfeasance reports |
 | [`ntpstats.masks`](https://thiagodefreitas.github.io/NetworkTime/api/masks/), [`ntpstats.report`](https://thiagodefreitas.github.io/NetworkTime/api/report/) | masks, HTML reports |

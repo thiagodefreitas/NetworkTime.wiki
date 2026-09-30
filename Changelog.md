@@ -15,6 +15,25 @@ uploads to PyPI.
 
 ## [Unreleased]
 
+## [2.11.0] - 2026-09-30
+
+### Added
+- **Roughtime** (#24): `ntpstats roughtime` and `ntpstats.roughtime` (draft-ietf-ntp-roughtime-19).
+  It verifies the delegation and response signatures, MINT/MAXT, and the Merkle proof. It chains
+  nonces over two rounds, runs the causal-ordering check, and writes and verifies malfeasance
+  reports. It gives an authenticated interval for the local clock's error (`--check-local`),
+  bundles the ecosystem server list and reads the draft's server-list JSON. It is compatible with
+  older-draft servers (nonce leaf, microsecond timestamps).
+- **NTS pools** (#24): NTS-KE NTP Server Deny records (draft-ietf-ntp-nts-keyexchange-pool-01),
+  `nts.pool_sessions()` and `ntpstats query --nts --pool N` give independent servers from one pool.
+- **RFC 9769 interleaved mode** (#24): `ntpstats query --interleaved` and
+  `sntp.query_interleaved()` use the server's precise transmit timestamp. Captures recognise
+  interleaved exchanges, recompute them with the precise timestamp and add an `interleaved`
+  column.
+- Live interop: NTS pool, Roughtime (chained, with the causal check) and interleaved-mode
+  sections. The NTPv5 client stays on draft-09, the current draft.
+- Docs: a [Protocols](Protocols) page.
+
 ## [2.10.0] - 2026-09-30
 
 ### Added

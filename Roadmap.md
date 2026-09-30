@@ -54,7 +54,7 @@ both groups already use (see the [tools landscape](Tools-Landscape)). Items are
 - ✅ CI integration: a GitHub Action (`uses: thiagodefreitas/NetworkTime@v2.10.0`) and pytest assertions. OpenTelemetry export remains. ([#36](https://github.com/thiagodefreitas/NetworkTime/issues/36))
 
 ### 2.11: Protocol watch
-- Roughtime client and consistency checks, NTS-KE pools, the current NTPv5 draft, RFC 9769 interleaved mode, all in the weekly Live interop. ([#24](https://github.com/thiagodefreitas/NetworkTime/issues/24))
+- ✅ Roughtime client and consistency checks, NTS-KE pools, the current NTPv5 draft, RFC 9769 interleaved mode, all in the weekly Live interop. ([#24](https://github.com/thiagodefreitas/NetworkTime/issues/24))
 
 ### 2.12: Metrology and research data
 - Frequency domain and h_α noise fitting. ([#25](https://github.com/thiagodefreitas/NetworkTime/issues/25))
@@ -106,3 +106,4 @@ See [CONTRIBUTING.md](https://github.com/thiagodefreitas/NetworkTime/blob/master
 | 2.8 | PTP from packet captures ([#19](https://github.com/thiagodefreitas/NetworkTime/issues/19)); time-error metrics with limits and masks ([#20](https://github.com/thiagodefreitas/NetworkTime/issues/20)); ns-exact capture timestamps |
 | 2.9 | ptp4l/ptpcheck live, w32tm, Prometheus import, clock-error bound validation, instrument profiles, `--negate` |
 | 2.10 | UTC traceability audit ([#22](https://github.com/thiagodefreitas/NetworkTime/issues/22)); change detection ([#23](https://github.com/thiagodefreitas/NetworkTime/issues/23)); GitHub Action and pytest assertions ([#36](https://github.com/thiagodefreitas/NetworkTime/issues/36)) |
+| 2.11 | Roughtime client with chained measurements and malfeasance reports; NTS pools; RFC 9769 interleaved mode (client and captures); all in the Live interop ([#24](https://github.com/thiagodefreitas/NetworkTime/issues/24)) |

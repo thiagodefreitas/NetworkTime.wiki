@@ -11,6 +11,7 @@
 - [Sources & bounds](Sources-Instruments-Bounds)
 - [Audit, events & CI](Audit-Events-CI)
 - [Monitoring](Monitoring)
+- [Protocols](Protocols)
 - [Validation](Validation)
 - [API reference](API-Reference)
 - [Live interop](Live-Interop)
