@@ -29,4 +29,7 @@ A [`TimeSeries`](https://thiagodefreitas.github.io/NetworkTime/api/series/) has 
 | [`ntpstats.bench`](https://thiagodefreitas.github.io/NetworkTime/api/bench/) | benchmark runner |
 | [`ntpstats.sntp`](https://thiagodefreitas.github.io/NetworkTime/api/sntp/), [`ntpstats.nts`](https://thiagodefreitas.github.io/NetworkTime/api/nts/) | measurement clients (NTPv4, RFC 9769 interleaved, NTPv5, NTS, NTS pools) |
 | [`ntpstats.roughtime`](https://thiagodefreitas.github.io/NetworkTime/api/roughtime/) | Roughtime client, chained measurements, malfeasance reports |
+| [`ntpstats.spectrum`](https://thiagodefreitas.github.io/NetworkTime/api/spectrum/), [`ntpstats.noisefit`](https://thiagodefreitas.github.io/NetworkTime/api/noisefit/) | PSDs, L(f); power-law noise fit h_α |
+| [`ntpstats.hat`](https://thiagodefreitas.github.io/NetworkTime/api/hat/), [`ntpstats.holdover`](https://thiagodefreitas.github.io/NetworkTime/api/holdover/) | N-cornered hat / Groslambert covariance; holdover prediction |
+| [`ntpstats.research`](https://thiagodefreitas.github.io/NetworkTime/api/research/) | CGGTTS, RINEX clock, Circular T, RIPE Atlas, NTP Pool |
 | [`ntpstats.masks`](https://thiagodefreitas.github.io/NetworkTime/api/masks/), [`ntpstats.report`](https://thiagodefreitas.github.io/NetworkTime/api/report/) | masks, HTML reports |

@@ -12,6 +12,8 @@
 - [Audit, events & CI](Audit-Events-CI)
 - [Monitoring](Monitoring)
 - [Protocols](Protocols)
+- [Metrology](Metrology)
+- [Research data](Research-Data)
 - [Validation](Validation)
 - [API reference](API-Reference)
 - [Live interop](Live-Interop)
