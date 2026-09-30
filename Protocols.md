@@ -47,9 +47,13 @@ The server list follows the draft's JSON format (section 8.3). The bundled list 
 Check the keys against the operators' own publications before relying on them. Servers are
 added with `host:port=BASE64KEY`.
 
-Compatibility: ntpstats offers versions 1, draft-11 and draft-12+ (0x8000000c). It also
-accepts responses in the older-draft form (nonce-only Merkle leaf, microsecond timestamps). The
-JSON output reports which form each server used (`merkle_leaf`).
+Compatibility: ntpstats offers versions 1, draft-08, draft-11 and draft-12+ (0x8000000c).
+Cloudflare's service documents draft-08 support. If a server does not answer the IETF request,
+ntpstats tries once with Google-Roughtime, the pre-IETF protocol: unframed messages, 64-byte
+nonces and hashes, microsecond timestamps. Some deployed servers still answer only that, and the
+output says which protocol answered. Chained nonces and malfeasance reports work across both. Responses in the older-draft form are
+accepted too (nonce-only Merkle leaf, microsecond timestamps). The JSON output reports which form
+each server used (`merkle_leaf`).
 
 Signature checks need `cryptography`: `pip install 'ntpstats[nts]'`.
 
