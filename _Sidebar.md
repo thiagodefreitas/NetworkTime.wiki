@@ -9,6 +9,7 @@
 - [Network & estimators](Network-and-Estimators)
 - [PTP & time error](PTP-and-Time-Error)
 - [Sources & bounds](Sources-Instruments-Bounds)
+- [Audit, events & CI](Audit-Events-CI)
 - [Monitoring](Monitoring)
 - [Validation](Validation)
 - [API reference](API-Reference)
