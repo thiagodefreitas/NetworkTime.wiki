@@ -33,4 +33,6 @@ A [`TimeSeries`](https://thiagodefreitas.github.io/NetworkTime/api/series/) has 
 | [`ntpstats.hat`](https://thiagodefreitas.github.io/NetworkTime/api/hat/), [`ntpstats.holdover`](https://thiagodefreitas.github.io/NetworkTime/api/holdover/) | N-cornered hat / Groslambert covariance; holdover prediction |
 | [`ntpstats.research`](https://thiagodefreitas.github.io/NetworkTime/api/research/) | CGGTTS, RINEX clock, Circular T, RIPE Atlas, NTP Pool, the interop dataset |
 | [`ntpstats.otlp`](https://thiagodefreitas.github.io/NetworkTime/api/otlp/) | OpenTelemetry (OTLP/HTTP JSON) export |
+| [`ntpstats.plugins`](https://thiagodefreitas.github.io/NetworkTime/api/plugins/) | plugin entry points and discovery |
+| [`ntpstats.adapters`](https://thiagodefreitas.github.io/NetworkTime/api/adapters/) | pandas, xarray, Parquet/Arrow |
 | [`ntpstats.masks`](https://thiagodefreitas.github.io/NetworkTime/api/masks/), [`ntpstats.report`](https://thiagodefreitas.github.io/NetworkTime/api/report/) | masks, HTML reports |
