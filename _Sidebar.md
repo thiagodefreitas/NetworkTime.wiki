@@ -17,6 +17,7 @@
 - [Research data](Research-Data)
 - [Dataframes & Parquet](Dataframes-and-Parquet)
 - [Writing a plugin](Writing-a-Plugin)
+- [Notebooks & gallery](Notebooks-and-Gallery)
 - [Validation](Validation)
 - [API reference](API-Reference)
 - [Live interop](Live-Interop)
