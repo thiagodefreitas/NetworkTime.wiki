@@ -8,6 +8,7 @@
 - [Input formats](Input-Formats)
 - [Statistics](Statistics)
 - [Network & estimators](Network-and-Estimators)
+- [Trace replay & PTP chains](Trace-Replay-and-PTP-Chains)
 - [PTP & time error](PTP-and-Time-Error)
 - [Sources & bounds](Sources-Instruments-Bounds)
 - [Audit, events & CI](Audit-Events-CI)
