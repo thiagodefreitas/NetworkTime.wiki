@@ -3,25 +3,73 @@
 
 **Validate, evaluate and study network time synchronisation.**
 
-ntpstats reads the logs of today's time daemons (ntpd 4.2.8, NTPsec, chrony, linuxptp), packet
-captures and CSV. It measures servers with NTPv4, NTS and experimental NTPv5 clients, and
-computes the offset, delay and frequency-stability statistics used in timing research and
-telecom standards, with confidence intervals and noise identification. A simulator with ground
-truth and a pluggable estimator API turn it into a test bench for synchronisation algorithms.
+ntpstats reads what time systems already produce:
+- logs of ntpd, NTPsec, chrony and linuxptp;
+- packet captures of NTP and PTP;
+- GNSS time-transfer and laboratory files;
+- network-simulator results.
 
-![Offset view](https://raw.githubusercontent.com/thiagodefreitas/NetworkTime/master/docs/img/ui-offset-light.png)
+It computes the statistics used in timing research and telecom standards, each with a stated
+uncertainty: frequency stability with confidence intervals and noise identification, time
+error, and an audited error bound to UTC. It measures servers itself with NTPv4, NTS, NTPv5 and
+Roughtime clients, and its simulator with ground truth is a test bench for synchronisation
+algorithms. Use it as a command-line tool, a Python library with a [stable API](https://thiagodefreitas.github.io/NetworkTime/api/stable/),
+a local web UI, or [in your browser](In-Your-Browser).
+
+```bash
+pip install ntpstats
+ntpstats ui /var/log/chrony/measurements.log      # local web UI
+ntpstats stability tracking.log -k oadev,tdev --ci 0.95
+```
+
+![Audit with verdict and error bound](https://raw.githubusercontent.com/thiagodefreitas/NetworkTime/master/docs/img/ui-audit.png)
+
+## Start here
 
 | Page | What it covers |
 |---|---|
-| [Getting started](Getting-Started) | install, the web UI, first analyses |
+| [Getting started](Getting-Started) | install, the web UI and its shortcuts, first analyses |
 | [CLI reference](CLI-Reference) | every command and its options |
-| [Formats](Input-Formats) | supported inputs, sign conventions, how to enable the logs |
-| [Statistics](Statistics) | ADEV … TheoH, EDF and confidence intervals, masks, dynamic views |
-| [Network and estimators](Network-and-Estimators) | delay floor, wedge, FPP, filters, the research bench |
+| [In your browser](In-Your-Browser) | the web UI running locally in the page (Pyodide), no install |
+| [Notebooks & gallery](Notebooks-and-Gallery) | runnable notebooks and reproductions of published results |
+
+## Analyse
+
+| Page | What it covers |
+|---|---|
+| [Formats](Input-Formats) | every supported input, sign conventions, how to enable the logs |
+| [Statistics](Statistics) | ADEV … TheoH, MTIE, EDF and confidence intervals, masks, dynamic views |
+| [Network & estimators](Network-and-Estimators) | delay floor, wedge, FPP, filters and estimators |
+| [PTP captures & time error](PTP-and-Time-Error) | PTP from captures, max\|TE\|, cTE, dTE, limits and masks |
+| [Sources, instruments & bounds](Sources-Instruments-Bounds) | live daemons, instrument profiles, clock-error bound validation |
+| [Metrology](Metrology) | power-law noise model, spectra, cornered hat, holdover |
+| [Research data](Research-Data) | CGGTTS, RINEX clock, Circular T, RIPE Atlas, NTP Pool, the interop dataset |
+
+## Operate and comply
+
+| Page | What it covers |
+|---|---|
+| [Audit, events & CI checks](Audit-Events-CI) | UTC traceability audit, change detection, GitHub Action, pytest assertions |
+| [Monitoring](Monitoring) | Prometheus/OpenMetrics, OpenTelemetry, Grafana |
+| [Protocols](Protocols) | NTS, NTS pools, NTPv5, Roughtime, RFC 9769 interleaved mode |
+
+## Research and integration
+
+| Page | What it covers |
+|---|---|
+| [Trace replay & PTP chains](Trace-Replay-and-PTP-Chains) | real network delays in the bench, boundary-clock chains, OMNeT++/INET and ns-3, reference algorithms |
+| [Dataframes & Parquet](Dataframes-and-Parquet) | pandas, xarray, Parquet/Arrow |
+| [Writing a plugin](Writing-a-Plugin) | add formats, estimators, detectors, masks and profiles from your own package |
+| [Stable32, TimeLab, allantools](Stable32-TimeLab-allantools) | moving data and code over, and checking the numbers agree |
+| [Stable API](https://thiagodefreitas.github.io/NetworkTime/api/stable/) and [API reference](API-Reference) | the 3.x API promise and every module |
+
+## Trust
+
+| Page | What it covers |
+|---|---|
 | [Validation](Validation) | how correctness is established, and how to validate your own setup |
-| [API reference](API-Reference) | Python API, generated from the source |
-| [Live interop](Live-Interop) | results against public NTP/NTS servers |
-| [State of the art](State-of-the-Art) | NTP in 2026 and a review of the 2012 prototype |
+| [Live interop](Live-Interop) | monthly results against public NTP/NTS/NTPv5/Roughtime servers |
+| [State of the art](State-of-the-Art) and [Tools landscape](Tools-Landscape) | where network time is in 2026, and how ntpstats relates to other tools |
 
 ntpstats is MIT-licensed, © 2012–2026 Thiago de Freitas. The only runtime dependency is numpy;
-matplotlib (static figures) and pyOpenSSL/cryptography (NTS) are optional extras.
+everything else (plots, NTS, dataframes) is an optional extra.
