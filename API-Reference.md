@@ -32,6 +32,7 @@ A [`TimeSeries`](https://thiagodefreitas.github.io/NetworkTime/api/series/) has 
 | [`ntpstats.simulate`](https://thiagodefreitas.github.io/NetworkTime/api/simulate/) | clocks, paths, scenarios with ground truth |
 | [`ntpstats.bench`](https://thiagodefreitas.github.io/NetworkTime/api/bench/) | benchmark runner |
 | [`ntpstats.trace`](https://thiagodefreitas.github.io/NetworkTime/api/trace/), [`ntpstats.ptpsim`](https://thiagodefreitas.github.io/NetworkTime/api/ptpsim/) | delay traces and replay; PTP servos and boundary-clock chains |
+| [`ntpstats.simio`](https://thiagodefreitas.github.io/NetworkTime/api/simio/) | OMNeT++/INET and ns-3 exchange formats |
 | [`ntpstats.sntp`](https://thiagodefreitas.github.io/NetworkTime/api/sntp/), [`ntpstats.nts`](https://thiagodefreitas.github.io/NetworkTime/api/nts/) | measurement clients (NTPv4, RFC 9769 interleaved, NTPv5, NTS, NTS pools) |
 | [`ntpstats.roughtime`](https://thiagodefreitas.github.io/NetworkTime/api/roughtime/) | Roughtime client, chained measurements, malfeasance reports |
 | [`ntpstats.spectrum`](https://thiagodefreitas.github.io/NetworkTime/api/spectrum/), [`ntpstats.noisefit`](https://thiagodefreitas.github.io/NetworkTime/api/noisefit/) | PSDs, L(f); power-law noise fit h_α |
