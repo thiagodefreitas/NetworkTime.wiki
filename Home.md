@@ -5,7 +5,7 @@
 
 ntpstats reads what time systems already produce:
 - logs of ntpd, NTPsec, chrony and linuxptp;
-- packet captures of NTP and PTP;
+- packet captures of NTP, NTP over PTP (RFC 10030) and PTP;
 - GNSS time-transfer and laboratory files;
 - network-simulator results.
 
@@ -40,7 +40,7 @@ ntpstats stability tracking.log -k oadev,tdev --ci 0.95
 | [Formats](Input-Formats) | every supported input, sign conventions, how to enable the logs |
 | [Statistics](Statistics) | ADEV … TheoH, MTIE, EDF and confidence intervals, masks, dynamic views |
 | [Network & estimators](Network-and-Estimators) | delay floor, wedge, FPP, filters and estimators |
-| [PTP captures & time error](PTP-and-Time-Error) | PTP from captures, max\|TE\|, cTE, dTE, limits and masks |
+| [PTP captures & time error](PTP-and-Time-Error) | PTP and NTP over PTP from captures, max\|TE\|, cTE, dTE, limits and masks |
 | [Sources, instruments & bounds](Sources-Instruments-Bounds) | live daemons, instrument profiles, clock-error bound validation |
 | [Metrology](Metrology) | power-law noise model, spectra, cornered hat, holdover |
 | [Research data](Research-Data) | CGGTTS, RINEX clock, Circular T, RIPE Atlas, NTP Pool, the interop dataset |
@@ -57,7 +57,7 @@ ntpstats stability tracking.log -k oadev,tdev --ci 0.95
 
 | Page | What it covers |
 |---|---|
-| [Trace replay & PTP chains](Trace-Replay-and-PTP-Chains) | real network delays in the bench, boundary-clock chains, OMNeT++/INET and ns-3, reference algorithms |
+| [Trace replay & PTP chains](Trace-Replay-and-PTP-Chains) | real network delays in the bench, PTP exchanges and transparent clocks, boundary-clock chains, OMNeT++/INET and ns-3, reference algorithms |
 | [Dataframes & Parquet](Dataframes-and-Parquet) | pandas, xarray, Parquet/Arrow |
 | [Writing a plugin](Writing-a-Plugin) | add formats, estimators, detectors, masks and profiles from your own package |
 | [Stable32, TimeLab, allantools](Stable32-TimeLab-allantools) | moving data and code over, and checking the numbers agree |
