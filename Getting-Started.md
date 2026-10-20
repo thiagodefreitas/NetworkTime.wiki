@@ -63,7 +63,7 @@ ntpstats dataset --trend                                      # public servers o
 ```
 
 To check a real client against an independent reference (a GNSS PPS logged by chrony), see the
-[validation campaign](https://thiagodefreitas.github.io/NetworkTime/validation-campaign/) and `ntpstats validate`.
+[validation campaign](Validation-Campaign) and `ntpstats validate`.
 
 Sample data for every format is in
 [`examples/data`](https://github.com/thiagodefreitas/NetworkTime/tree/master/examples/data).

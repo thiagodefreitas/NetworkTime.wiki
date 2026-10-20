@@ -115,7 +115,7 @@ servers every week from GitHub-hosted runners, and records one run per month in 
 ## Not yet done
 
 - Long-term real logs against an independent reference. The protocol and the analysis are ready
-  ([validation campaign](https://thiagodefreitas.github.io/NetworkTime/validation-campaign/), `ntpstats validate`); the first campaign on real
+  ([validation campaign](Validation-Campaign), `ntpstats validate`); the first campaign on real
   hardware is tracked in [#41](https://github.com/thiagodefreitas/NetworkTime/issues/41).
 
 Contributions of reference datasets and Stable32 outputs are welcome.
@@ -130,7 +130,7 @@ ntpstats validate /var/log/chrony/refclocks.log --tracking /var/log/chrony/track
 ntpstats compare /var/log/chrony/tracking.log /var/log/chrony/refclocks.log --ref-peer PPS0
 ```
 
-The [validation campaign](https://thiagodefreitas.github.io/NetworkTime/validation-campaign/) page describes the hardware, the chrony
+The [validation campaign](Validation-Campaign) page describes the hardware, the chrony
 configuration and how to read and share the result.
 
 To check a synchronisation algorithm rather than a deployment, simulate the scenario with

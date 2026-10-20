@@ -46,8 +46,10 @@ A [`TimeSeries`](https://thiagodefreitas.github.io/NetworkTime/api/series/) has 
 | [`ntpstats.pcap`](https://thiagodefreitas.github.io/NetworkTime/api/pcap/), [`ntpstats.ptp`](https://thiagodefreitas.github.io/NetworkTime/api/ptp/) | NTP, NTP over PTP and CSPTP exchanges from pcap/pcapng captures; PTP flows |
 | [`ntpstats.timeerror`](https://thiagodefreitas.github.io/NetworkTime/api/timeerror/) | max\|TE\|, cTE, dTE, TEL, limits and masks |
 | [`ntpstats.ubx`](https://thiagodefreitas.github.io/NetworkTime/api/ubx/), [`ntpstats.gnsslab`](https://thiagodefreitas.github.io/NetworkTime/api/gnsslab/) | u-blox UBX, gpsd PPS, TAPR TICC, PPS sawtooth correction |
-| [`ntpstats.sources`](https://thiagodefreitas.github.io/NetworkTime/api/sources/), [`ntpstats.profiles`](https://thiagodefreitas.github.io/NetworkTime/api/profiles/) | live samples from the local daemon (chrony, ntpd, ntpd-rs, ptp4l, ptpcheck, gpsd); instrument profiles |
+| [`ntpstats.sources`](https://thiagodefreitas.github.io/NetworkTime/api/sources/), [`ntpstats.profiles`](https://thiagodefreitas.github.io/NetworkTime/api/profiles/) | live samples from the local daemon (chrony, ntpd, ntpd-rs, ptp4l, ptpcheck, gpsd); instrument profiles and column mapping |
 | [`ntpstats.bounds`](https://thiagodefreitas.github.io/NetworkTime/api/bounds/) | validation of clock-error bounds (ClockBound, fbclock) |
+| [`ntpstats.hwclocks`](https://thiagodefreitas.github.io/NetworkTime/api/hwclocks/) | PHC against the system clock, OCP Time Card, ClockBound and fbclock windows, ptp4l port states |
+| [`ntpstats.fleet`](https://thiagodefreitas.github.io/NetworkTime/api/fleet/) | many hosts ranked against the same limits; matching Prometheus alert rules |
 | [`ntpstats.audit`](https://thiagodefreitas.github.io/NetworkTime/api/audit/), [`ntpstats.events`](https://thiagodefreitas.github.io/NetworkTime/api/events/) | UTC traceability audit; steps, spikes, route changes, leap smears |
 | [`ntpstats.disciplines`](https://thiagodefreitas.github.io/NetworkTime/api/disciplines/) | clock disciplines in closed loop: ntpd (reference or RFC 5905 constants), LOCKCLOCK, Levine's Kalman |
 | [`ntpstats.polladvice`](https://thiagodefreitas.github.io/NetworkTime/api/polladvice/) | poll-interval advice: the longest interval that meets an accuracy target |

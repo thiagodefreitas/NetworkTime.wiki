@@ -43,7 +43,7 @@ ntpstats stability tracking.log -k oadev,tdev --ci 0.95
 | [Statistics](Statistics) | ADEV … TheoH, MTIE, EDF and confidence intervals, masks, dynamic views |
 | [Network & estimators](Network-and-Estimators) | delay floor, wedge, FPP, filters and estimators |
 | [PTP captures & time error](PTP-and-Time-Error) | PTP and NTP over PTP from captures, max\|TE\|, cTE, dTE, limits and masks |
-| [Sources, instruments & bounds](Sources-Instruments-Bounds) | live daemons, instrument profiles, clock-error bound validation |
+| [Sources, instruments & bounds](Sources-Instruments-Bounds) | live daemons, PTP hardware clocks and the OCP Time Card, instrument profiles and column mapping, ClockBound and fbclock bounds |
 | [Metrology](Metrology) | power-law noise model, spectra, cornered hat, holdover, poll-interval advice |
 | [Research data](Research-Data) | CGGTTS, RINEX clock, Circular T, RIPE Atlas, NTP Pool, the interop dataset |
 
@@ -52,6 +52,7 @@ ntpstats stability tracking.log -k oadev,tdev --ci 0.95
 | Page | What it covers |
 |---|---|
 | [Audit, events & CI checks](Audit-Events-CI) | UTC traceability audit, change detection, GitHub Action, pytest assertions |
+| [Fleet view](Fleet-View) | many hosts ranked against the same limits, and matching alert rules |
 | [Monitoring](Monitoring) | Prometheus/OpenMetrics, OpenTelemetry, Grafana |
 | [Protocols](Protocols) | NTS, NTS pools, NTPv5, Roughtime, RFC 9769 interleaved mode |
 
@@ -70,7 +71,7 @@ ntpstats stability tracking.log -k oadev,tdev --ci 0.95
 | Page | What it covers |
 |---|---|
 | [Validation](Validation) | how correctness is established: NIST SP 1065, Stable32 cross-check, simulations |
-| [Validation campaign](https://thiagodefreitas.github.io/NetworkTime/validation-campaign/) | a real chrony client against a GNSS PPS with `ntpstats validate` |
+| [Validation campaign](Validation-Campaign) | a real chrony client against a GNSS PPS with `ntpstats validate` |
 | [Live interop](Live-Interop) | monthly results against public NTP/NTS/NTPv5/Roughtime servers |
 | [State of the art](State-of-the-Art) and [Tools landscape](Tools-Landscape) | where network time is in 2026, and how ntpstats relates to other tools |
 
