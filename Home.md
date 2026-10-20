@@ -5,20 +5,21 @@
 **Validate, evaluate and study network time synchronisation.**
 
 ntpstats reads what time systems already produce:
-- logs of ntpd, NTPsec, chrony and linuxptp;
+- logs of ntpd, NTPsec, chrony, ntpd-rs, linuxptp and gpsd, u-blox receivers and TAPR TICC counters;
 - packet captures of NTP, NTP over PTP (RFC 10030) and PTP;
 - GNSS time-transfer and laboratory files;
 - network-simulator results.
 
 It computes the statistics used in timing research and telecom standards, each with a stated
 uncertainty: frequency stability with confidence intervals and noise identification, time
-error, and an audited error bound to UTC. It measures servers itself with NTPv4, NTS, NTPv5 and
+error, an audited error bound to UTC, and the true error of a clock against an independent GNSS
+PPS reference. It measures servers itself with NTPv4, NTS, NTPv5 and
 Roughtime clients, and its simulator with ground truth is a test bench for synchronisation
 algorithms. Use it as a command-line tool, a Python library with a [stable API](https://thiagodefreitas.github.io/NetworkTime/api/stable/),
 a local web UI, or [in your browser](In-Your-Browser).
 
 ```bash
-pip install ntpstats
+pip install ntpstats                              # or: conda install -c conda-forge ntpstats
 ntpstats ui /var/log/chrony/measurements.log      # local web UI
 ntpstats stability tracking.log -k oadev,tdev --ci 0.95
 ```
@@ -43,7 +44,7 @@ ntpstats stability tracking.log -k oadev,tdev --ci 0.95
 | [Network & estimators](Network-and-Estimators) | delay floor, wedge, FPP, filters and estimators |
 | [PTP captures & time error](PTP-and-Time-Error) | PTP and NTP over PTP from captures, max\|TE\|, cTE, dTE, limits and masks |
 | [Sources, instruments & bounds](Sources-Instruments-Bounds) | live daemons, instrument profiles, clock-error bound validation |
-| [Metrology](Metrology) | power-law noise model, spectra, cornered hat, holdover |
+| [Metrology](Metrology) | power-law noise model, spectra, cornered hat, holdover, poll-interval advice |
 | [Research data](Research-Data) | CGGTTS, RINEX clock, Circular T, RIPE Atlas, NTP Pool, the interop dataset |
 
 ## Operate and comply
@@ -58,7 +59,7 @@ ntpstats stability tracking.log -k oadev,tdev --ci 0.95
 
 | Page | What it covers |
 |---|---|
-| [Trace replay & PTP chains](Trace-Replay-and-PTP-Chains) | real network delays in the bench, PTP exchanges and transparent clocks, boundary-clock chains, OMNeT++/INET and ns-3, reference algorithms |
+| [Trace replay & PTP chains](Trace-Replay-and-PTP-Chains) | the estimator bench and clock disciplines (ntpd, LOCKCLOCK), real network delays, PTP exchanges and transparent clocks, boundary-clock chains, OMNeT++/INET and ns-3, reference algorithms |
 | [Dataframes & Parquet](Dataframes-and-Parquet) | pandas, xarray, Parquet/Arrow |
 | [Writing a plugin](Writing-a-Plugin) | add formats, estimators, detectors, masks and profiles from your own package |
 | [Stable32, TimeLab, allantools](Stable32-TimeLab-allantools) | moving data and code over, and checking the numbers agree |
@@ -68,7 +69,8 @@ ntpstats stability tracking.log -k oadev,tdev --ci 0.95
 
 | Page | What it covers |
 |---|---|
-| [Validation](Validation) | how correctness is established, and how to validate your own setup |
+| [Validation](Validation) | how correctness is established: NIST SP 1065, Stable32 cross-check, simulations |
+| [Validation campaign](https://thiagodefreitas.github.io/NetworkTime/validation-campaign/) | a real chrony client against a GNSS PPS with `ntpstats validate` |
 | [Live interop](Live-Interop) | monthly results against public NTP/NTS/NTPv5/Roughtime servers |
 | [State of the art](State-of-the-Art) and [Tools landscape](Tools-Landscape) | where network time is in 2026, and how ntpstats relates to other tools |
 
