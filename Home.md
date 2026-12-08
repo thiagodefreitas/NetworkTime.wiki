@@ -73,6 +73,7 @@ ntpstats stability tracking.log -k oadev,tdev --ci 0.95
 | [Validation](Validation) | how correctness is established: NIST SP 1065, Stable32 cross-check, simulations |
 | [Validation campaign](Validation-Campaign) | a real chrony client against a GNSS PPS with `ntpstats validate` |
 | [Live interop](Live-Interop) | monthly results against public NTP/NTS/NTPv5/Roughtime servers |
+| [Research agenda](Research-Agenda) | what recent papers and standards suggest building next, ranked, with references |
 | [State of the art](State-of-the-Art) and [Tools landscape](Tools-Landscape) | where network time is in 2026, and how ntpstats relates to other tools |
 
 ntpstats is MIT-licensed, © 2012–2026 Thiago de Freitas. The only runtime dependency is numpy;
